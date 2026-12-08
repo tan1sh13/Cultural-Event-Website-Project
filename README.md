@@ -107,3 +107,5 @@ This project demonstrates understanding of:
 •	Regular expressions
 •	Working with date and time
 •	Browser console usage
+
+Last updated: 2026-12-08
